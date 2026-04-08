@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "imgclip",
+  "version": "1.0",
+  "description": "Copy Twitter image URL without name query parameter",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "imgclip@example.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
